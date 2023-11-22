@@ -1,22 +1,22 @@
-NAME = ft_printf.a
+NAME = libftprintf.a
 
-cc = cc
-CFlag = -Wall -Werror -Wextra
+CC = cc
+CFLAGS = -Wall -Werror -Wextra
 RM = rm -f
 AR = ar rcs
-Files = ft_printdeci.c ft_printf1.c ft_printhexa.c
-OFiles = $(Files:.c=.o)
+FILES = ft_printdeci.c ft_printf1.c ft_printhexa.c ft_strlen.c
+OFILES = $(FILES:.c=.o)
 
 all: $(NAME)
 
 %.o : %.c
-	$(CC) $(CFlags) -o $@ -c $<
+	$(CC) $(CFLAGS) -o $@ -c $<
 
-$(NAME) : $(OFiles)
-	$(AR) $(NAME) $(OFiles)
+$(NAME) : $(OFILES)
+	$(AR) $(NAME) $(OFILES)
 
 clean :
-	$(RM) $(OFiles)
+	$(RM) $(OFILES)
 
 fclean : clean
 	$(RM) $(NAME)

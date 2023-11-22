@@ -1,32 +1,34 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_printf.h                                        :+:      :+:    :+:   */
+/*   libftprintf.h                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: jhatchi- <jhatchi-@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2023/11/20 13:09:02 by jhatchi-          #+#    #+#             */
-/*   Updated: 2023/11/20 16:27:04 by jhatchi-         ###   ########.fr       */
+/*   Updated: 2023/11/22 10:31:36 by jhatchi-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#ifndef FT_PRINTF_H
-# define FT_PRINTF_H
+#ifndef LIBFTPRINTF_H
+# define LIBFTPRINTF_H
 
 # include <stdarg.h>
 # include <unistd.h>
 
 int		ft_printf(const char *str, ...);
-int		ft_check(char s, const char *str, va_list args, int i);
-char	ft_is(const char *str);
+int		ft_check(char s, va_list args);
+char	ft_is(char str);
 int		ft_printcarac(char c);
 int		ft_printstr(char *s);
-int		ft_printdeci(int d, int i);
-int		ft_printideci(int i, int i2);
-int		ft_printudeci(unsigned int u, int i);
-int		ft_printhexa(void *p, int i);
-int		ft_printi_hexa(int X, int i);
-int		ft_printihexa(int x, int i);
+int		ft_printdeci(int d);
+int		ft_printideci(int i);
+int		ft_printudeci(unsigned int u);
+int		ft_printvoid(void *p);
+int		ft_printihexa(unsigned int x);
+int		ft_printi_hexa(unsigned int X);
 int		ft_printpourcent(int i);
+int		ft_strlen(const char *str);
+int		ft_printihexa1(unsigned long int x);
 
 #endif
