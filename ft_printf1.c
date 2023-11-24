@@ -6,7 +6,7 @@
 /*   By: jhatchi- <jhatchi-@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2023/11/20 11:06:18 by jhatchi-          #+#    #+#             */
-/*   Updated: 2023/11/22 10:31:14 by jhatchi-         ###   ########.fr       */
+/*   Updated: 2023/11/24 14:14:18 by jhatchi-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -68,6 +68,8 @@ int	ft_printf(const char *str, ...)
 	j = 0;
 	va_start(args, str);
 	size = ft_strlen(str);
+	if (!str)
+		return (-1);
 	while (str[j] && j < size)
 	{
 		while (str[j] != '%' && str[j] && j < size)
