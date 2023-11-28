@@ -4,7 +4,7 @@ CC = cc
 CFLAGS = -Wall -Werror -Wextra
 RM = rm -f
 AR = ar rcs
-FILES = ft_printdeci.c ft_printf1.c ft_printhexa.c ft_strlen.c
+FILES = ft_printdeci.c ft_printf.c ft_printhexa.c ft_strlen.c
 OFILES = $(FILES:.c=.o)
 
 all: $(NAME)

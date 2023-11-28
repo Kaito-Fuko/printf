@@ -6,12 +6,12 @@
 /*   By: jhatchi- <jhatchi-@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2023/11/20 13:09:02 by jhatchi-          #+#    #+#             */
-/*   Updated: 2023/11/22 10:31:36 by jhatchi-         ###   ########.fr       */
+/*   Updated: 2023/11/28 14:59:31 by jhatchi-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#ifndef LIBFTPRINTF_H
-# define LIBFTPRINTF_H
+#ifndef FT_PRINTF_H
+# define FT_PRINTF_H
 
 # include <stdarg.h>
 # include <unistd.h>

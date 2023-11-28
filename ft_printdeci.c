@@ -6,11 +6,11 @@
 /*   By: jhatchi- <jhatchi-@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2023/11/20 13:14:36 by jhatchi-          #+#    #+#             */
-/*   Updated: 2023/11/22 10:28:08 by jhatchi-         ###   ########.fr       */
+/*   Updated: 2023/11/28 15:00:01 by jhatchi-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libftprintf.h"
+#include "ft_printf.h"
 #include <unistd.h>
 
 int	ft_printcarac(char c)

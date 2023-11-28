@@ -1,16 +1,16 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_printf1.c                                       :+:      :+:    :+:   */
+/*   ft_printf.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: jhatchi- <jhatchi-@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2023/11/20 11:06:18 by jhatchi-          #+#    #+#             */
-/*   Updated: 2023/11/24 14:14:18 by jhatchi-         ###   ########.fr       */
+/*   Updated: 2023/11/28 15:09:30 by jhatchi-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libftprintf.h"
+#include "ft_printf.h"
 #include <stdarg.h>
 
 void	ft_putstr(char *str)
@@ -66,10 +66,10 @@ int	ft_printf(const char *str, ...)
 
 	i = 0;
 	j = 0;
-	va_start(args, str);
-	size = ft_strlen(str);
 	if (!str)
 		return (-1);
+	va_start(args, str);
+	size = ft_strlen(str);
 	while (str[j] && j < size)
 	{
 		while (str[j] != '%' && str[j] && j < size)
@@ -90,11 +90,13 @@ int	ft_printf(const char *str, ...)
 #include <limits.h>
 int main()
 {
-	char *o = "origami";
-	printf(" %p\n %p\n ", LONG_MIN, LONG_MAX);
-	printf("%i\n", ft_printf(" 1 %p 2 %p ", LONG_MIN, LONG_MAX));
+	int i = ft_printf(NULL);
+	printf("%i", i);
+	// char *o = "origami";
+	// printf(" %p\n %p\n ", LONG_MIN, LONG_MAX);
+	// printf("%i\n", ft_printf(" 1 %p 2 %p ", LONG_MIN, LONG_MAX));
 	// ft_printf(" %p %p ", LONG_MIN, LONG_MAX);
-	printf(" \n%p\n %p\n ", ULONG_MAX, -ULONG_MAX);
-	printf("%i\n", ft_printf(" 1 %p 2 %p ", ULONG_MAX, -ULONG_MAX));
+	// printf(" \n%p\n %p\n ", ULONG_MAX, -ULONG_MAX);
+	// printf("%i\n", ft_printf(" 1 %p 2 %p ", ULONG_MAX, -ULONG_MAX));
 	// ft_printf(" %p %p ", ULONG_MAX, -ULONG_MAX);
 }*/
